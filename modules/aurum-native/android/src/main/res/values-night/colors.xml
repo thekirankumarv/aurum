@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aurum_bg">#F20E1424</color>
+    <color name="aurum_border">#33E5C07B</color>
+    <color name="aurum_text">#F2EEE4</color>
+    <color name="aurum_muted">#7D86A0</color>
+    <color name="aurum_accent">#E5C07B</color>
+    <color name="aurum_accent_soft">#1FE5C07B</color>
+    <color name="aurum_on_accent">#0B1020</color>
+    <color name="aurum_divider">#1FE5C07B</color>
+    <color name="aurum_up">#8DD3A8</color>
+    <color name="aurum_up_soft">#248DD3A8</color>
+    <color name="aurum_down">#F08A80</color>
+    <color name="aurum_down_soft">#24F08A80</color>
+    <color name="aurum_warn">#E0A458</color>
+</resources>
