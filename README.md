@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://aurumrates.vercel.app"><b>aurumrates.vercel.app</b></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/thekirankumarv/aurum/releases/latest"><img src="https://img.shields.io/github/v/release/thekirankumarv/aurum?label=download&color=E5C07B" alt="Latest release" /></a>
   <img src="https://img.shields.io/badge/platform-Android-3DDC84" alt="Android" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a>
@@ -69,7 +73,7 @@
 
 ## Install
 
-1. Download `Aurum-vX.Y.Z.apk` from the [latest release](https://github.com/thekirankumarv/aurum/releases/latest).
+1. Download `Aurum-vX.Y.Z.apk` from the [latest release](https://github.com/thekirankumarv/aurum/releases/latest) or the [website](https://aurumrates.vercel.app).
 2. Open it on your Android phone and allow installs from your browser or file manager if asked.
 3. Add the widget from your home screen's widget picker (search "Aurum").
 
