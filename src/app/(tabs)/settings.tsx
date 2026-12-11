@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { Linking, Text, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { Mark } from '../../components/Mark';
@@ -73,6 +74,8 @@ export default function Settings() {
             onPress={() => Linking.openURL(REPO_PAGE)}
             right={<Icon name="external" size={18} color={t.faint} />}
           />
+          <Divider />
+          <SettingRow icon="heart" tone={t.down} title="Support the developer" sub="Buy me a coffee" onPress={() => router.push('/support')} />
         </Glass>
       </Section>
 

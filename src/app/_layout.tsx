@@ -76,6 +76,7 @@ export default function Root() {
         <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: 'transparent' }, animation: 'slide_from_right' }}>
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="metal/[id]" />
+          <Stack.Screen name="support" />
           <Stack.Screen name="alert" options={{ presentation: 'transparentModal', animation: 'none' }} />
         </Stack>
         <UpdateHost />
